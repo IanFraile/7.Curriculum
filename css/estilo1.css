@@ -34,7 +34,7 @@ table,th,td {
 
 a {text-decoration: none;}
 
-a:lik {
+a:link {
     color: purple;
     size: 2em;
 }
